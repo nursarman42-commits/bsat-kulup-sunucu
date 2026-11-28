@@ -1,0 +1,2 @@
+drwxrwxr-x 2 casper kulup 4096 Nov 28 20:31 /srv/kulup
+kulup:x:1001:casper
